@@ -1,0 +1,12 @@
+node_modules
+npm-debug.log
+.env
+.env.local
+*.log
+.DS_Store
+service-account-key.json
+.git
+.gitignore
+# Keep package-lock.json for npm ci
+!package-lock.json
+
